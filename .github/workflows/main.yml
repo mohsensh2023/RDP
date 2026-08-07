@@ -59,7 +59,7 @@ jobs:
 
       - name: Install Tailscale
         run: |
-          $tsUrl = "https://pkgs.tailscale.com/stable/tailscale-setup-1.102.2.exe"
+          $tsUrl = "https://pkgs.tailscale.com/stable/tailscale-setup-1.82.5.exe"
           $installerPath = "$env:TEMP\tailscale.msi"
           
           Invoke-WebRequest -Uri $tsUrl -OutFile $installerPath
